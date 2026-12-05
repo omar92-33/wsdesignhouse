@@ -2,6 +2,13 @@ import { Container, Eyebrow } from "@/components/site/Section";
 import { Reveal } from "@/components/site/Reveal";
 const certificates = [
   {
+    src: "/media/december/arcbazar-1.jpg",
+    title: "Honorable Mention · Apartment Competition",
+    issuer: "Arcbazar International Design Competitions",
+    date: "2026",
+    alt: "Arcbazar certificate of honorable mention presented to Dr Wessam Abdellatif",
+  },
+  {
     src: "/media/cert-arcbazar.webp",
     title: "3rd Prize · LX Club and Offices Competition",
     issuer: "Arcbazar, Cambridge, Massachusetts",
