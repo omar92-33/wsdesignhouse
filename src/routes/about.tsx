@@ -74,6 +74,26 @@ function About() {
 
       <Certificates />
 
+      <section className="desktop-section border-t border-border py-20" aria-labelledby="press-heading">
+        <Container>
+          <Eyebrow>Dr. Wessam Abdellatif</Eyebrow>
+          <h2 id="press-heading" className="display mt-8 text-[clamp(2.25rem,5vw,4rem)]">Press &amp; Events</h2>
+          <div className="mt-12 grid gap-10 sm:grid-cols-2">
+            {[
+              { file: "business-magazine-uae", title: "Business Magazine UAE", detail: "October 2026 cover · Top 10 Visionary Leaders Shaping Business" },
+              { file: "egyptian-women-forum", title: "Egyptian Women Forum", detail: "Forum invitation · 28 September, The Nile Ritz-Carlton, Cairo" },
+            ].map(({ file, title, detail }) => (
+              <figure key={file}>
+                <a href={`/media/december/${file}.jpg`} aria-label={`View the full ${title} image`}>
+                  <img className="h-96 w-full object-contain" loading="lazy" src={`/media/december/${file}.jpg`} alt={`Dr. Wessam Abdellatif featured by ${title}`} />
+                </a>
+                <figcaption className="mt-5"><h3 className="font-display text-2xl">{title}</h3><p className="mt-2 text-muted-foreground">{detail}</p></figcaption>
+              </figure>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       <section className="desktop-section bg-ink py-20 text-ivory lg:py-24 2xl:py-36">
         <Container>
           <Reveal>
