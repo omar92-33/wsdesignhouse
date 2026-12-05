@@ -11,6 +11,34 @@ import { italyProject } from "./italy-project";
 import { austriaProject } from "./austria-project";
 
 export const portfolioProjects: PortfolioProject[] = [
+  {
+    name: "Villette Penthouse", country: "Egypt", code: "eg", category: "Residential",
+    description: "Interior and roof terrace design for a penthouse in Villette, New Cairo.",
+    gallery: [
+      { src: "/media/december/villette-12.jpg", label: "Rooftop pergola", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-04.jpg", label: "Bedroom", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-06.jpg", label: "TV wall", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-07.jpg", label: "Kitchen", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-09.jpg", label: "Bathroom and laundry", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-11.jpg", label: "Roof terrace plan", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-13.jpg", label: "Outdoor kitchen", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/villette-14.jpg", label: "Evening terrace", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+    ],
+  },
+  {
+    name: "Flores Master Bathroom", country: "USA", code: "us", category: "Residential",
+    description: "Two proposals for a primary bathroom renovation in Colorado, exploring layout, storage and finishes.",
+    gallery: [
+      { src: "/media/december/flores-12.jpg", label: "Aqua Retreat vanity", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-13.jpg", label: "Entry view", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-14.jpg", label: "Vanity and storage", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-15.jpg", label: "Bathtub alcove", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-17.jpg", label: "Proposed floor plan", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-24.jpg", label: "Alternative vanity design", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-26.jpg", label: "Alternative bathtub setting", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+      { src: "/media/december/flores-29.jpg", label: "Vanity details", width: 1400, height: 991, crop: [0, 0, 1400, 991], contain: true },
+    ],
+  },
   bahrainProject, serbiaProject, swedenProject, norwayProject, pilatesProject, usaGardenProject, australiaProject, saudiProject, italyProject, austriaProject, ...egyptProjects,
 ];
 
@@ -95,4 +123,3 @@ export const projectStories: Record<string, { location: string; approach: string
     details: "The supplied gallery documents the room and its details, with close views of the finishes and the arrangement of the bathroom elements.",
   },
 };
-
